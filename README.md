@@ -1,87 +1,139 @@
-## 📸 Excel Output Preview
+# 🗺️ Google Maps Business Lead Generator
 
-| Preview 1 | Preview 2 | Preview 3 |
-| :--- | :--- | :--- |
-| ![Preview 1](output_preview1.png) | ![Preview 2](output_preview2.png) | ![Preview 3](output_preview3.png) |
+**An automated Python-based business lead collection tool that extracts publicly displayed local business information and organizes it into structured CSV datasets.**
 
-Google Maps Business Lead Generator
+<p align="center">
+  <img src="output_preview1.png" width="32%" alt="Business lead output preview 1"/>
+  <img src="output_preview2.png" width="32%" alt="Business lead output preview 2"/>
+  <img src="output_preview3.png" width="32%" alt="Business lead output preview 3"/>
+</p>
 
-A Python-based automation tool that collects publicly available local business information from Google Maps and exports the results into an Excel file.
+## 📌 Overview
 
-Overview
+Google Maps Business Lead Generator is a Python automation project designed to collect publicly displayed business information from Google Maps search results.
 
-This project automates the process of collecting local business leads from Google Maps. It gathers important business information and saves the results into a structured Excel spreadsheet, making it useful for lead generation, market research, and business analysis.
+The tool uses Selenium browser automation to navigate search results, visit individual business profiles, extract available information, and export the collected records into a CSV file using Pandas.
 
-Features
+It demonstrates practical applications of Python, browser automation, web data extraction, and structured data processing.
 
-- Collects business names
-- Extracts phone numbers
-- Extracts addresses
-- Extracts ratings
-- Extracts website links (when available)
-- Exports data to Excel (.xlsx)
-- Automated data collection using Selenium and Playwright
+## ✨ Features
 
-Technologies Used
+- 🔎 Search local businesses by category and location.
+- 🏢 Extract business names.
+- 📞 Collect available phone numbers.
+- 📍 Extract business addresses.
+- ⭐ Collect displayed business ratings.
+- 🌐 Retrieve available website URLs.
+- 📧 Attempt to extract publicly displayed email links.
+- 📊 Organize collected information using Pandas.
+- 📁 Export results into a CSV file.
 
-- Python
-- Selenium
-- Playwright
-- Pandas
-- OpenPyXL
-- WebDriver Manager
+## 🛠️ Technology Stack
 
-Sample Output
+| Technology | Purpose |
+|---|---|
+| Python | Core programming language |
+| Selenium | Browser automation |
+| Chrome WebDriver | Browser interaction |
+| WebDriver Manager | ChromeDriver management |
+| Pandas | Data processing and organization |
 
-The generated Excel file contains:
+## ⚙️ How It Works
 
-Business Name| Phone Number| Address| Rating| Website
+1. Launches Chrome using Selenium.
+2. Opens a Google Maps business search.
+3. Scrolls through the available business results.
+4. Opens individual business listings.
+5. Extracts available business information.
+6. Organizes the collected records into a Pandas DataFrame.
+7. Exports the results into a CSV file.
 
-Example Use Case
+## 📂 Sample Output
 
-Input:
+The generated CSV file contains the following columns:
 
-- Business Type: Dentist
-- Location: Hyderabad
+| Column | Description |
+|---|---|
+| Business Name | Name of the business |
+| Website Name | Website URL when available |
+| Phone | Business contact number |
+| Address | Business location |
+| Rating | Displayed business rating |
+| Email | Email link when available |
 
-Output:
+**Example search:** Dentists in Hyderabad
 
-- 100+ business leads collected
-- Business Name
-- Phone Number
-- Address
-- Rating
-- Website
+**Output filename:** `All_Dentists_Hyderabad_With_Email.csv`
 
-Installation
+Email addresses may not be available for every business listing.
 
-Install the required dependencies:
+## 🚀 Installation
 
-pip install selenium playwright pandas openpyxl webdriver-manager
+### 1. Clone the repository
 
-Usage
+```bash
+git clone https://github.com/veerabhadrareddy31-lab/google-maps-lead-generator.git
+```
 
-Run the script:
+### 2. Navigate to the project folder
 
+```bash
+cd google-maps-lead-generator
+```
+
+### 3. Install dependencies
+
+```bash
+pip install selenium pandas webdriver-manager
+```
+
+### 4. Run the script
+
+```bash
 python dentist_scraper.py
+```
 
-After execution, the collected business data will be automatically exported to an Excel file.
+**Requirements:**
+- Python installed on your system.
+- Google Chrome browser.
+- Internet connection.
 
-Project Structure
+## 📸 Output Previews
 
-google-maps-business-lead-generator/
-│
-├── dentist_scraper.py
-├── README.md
-├── sample_data.csv
-└── screenshot.png
+The repository includes sample screenshots demonstrating the structured business lead output.
 
-Disclaimer
+- [View Preview 1](output_preview1.png)
+- [View Preview 2](output_preview2.png)
+- [View Preview 3](output_preview3.png)
 
-This project is intended for educational purposes and for collecting publicly available information only. Users should respect Google Maps Terms of Service and applicable laws when using this tool.
+## 🎯 Use Cases
 
-Author
+- Local business research.
+- Market research and analysis.
+- Exploring business directories.
+- Learning Python browser automation.
+- Practicing structured data extraction.
 
-Veera Bhadra Reddy
+## ⚠️ Responsible Usage
 
-GitHub: veerabhadrareddy31-lab
+This project is intended for educational purposes and responsible data research.
+
+- Respect Google Maps Terms of Service and applicable laws.
+- Do not collect or use personal information without an appropriate lawful basis.
+- Avoid excessive automated requests.
+- Use authorized data access methods and APIs where appropriate.
+- Do not use collected information for unsolicited or prohibited communications.
+
+## 👨‍💻 Author
+
+**Veera Bhadra Reddy**
+
+Python Developer | Automation Enthusiast | AI-Assisted Application Builder
+
+- GitHub: [@veerabhadrareddy31-lab](https://github.com/veerabhadrareddy31-lab)
+
+---
+
+<p align="center">
+  <b>Built with Python 🐍 and a passion for automation.</b>
+</p>
